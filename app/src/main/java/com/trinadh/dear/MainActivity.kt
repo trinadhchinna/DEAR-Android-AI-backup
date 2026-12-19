@@ -19,7 +19,7 @@ class MainActivity : Activity() {
     private lateinit var scroll: ScrollView
 
     private val workerUrl =
-        "https://trinadh-ai-brain.valleputrinadh5.workers.dev"
+        "https://trinadh-ai-brain.valleputrinadh5.workers.dev/chat"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
